@@ -1,0 +1,4 @@
+Contact: https://dannie-almarales.github.io/#contacto
+Expires: 2027-12-27T23:59:59.000Z
+Preferred-Languages: es, en
+Policy: https://github.com/dannie-almarales/dannie-almarales.github.io/blob/main/SECURITY.md
