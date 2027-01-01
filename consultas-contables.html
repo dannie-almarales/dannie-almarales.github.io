@@ -57,30 +57,35 @@ button.action{margin-top:13px;border:1px solid var(--ink);border-radius:0;backgr
 .hidden{display:none!important}html,body{width:100%;max-width:100%;overflow-x:hidden}.top-inner>*{min-width:0}
 
 @media(max-width:800px){
-  body{font-size:17px;line-height:1.58}
-  .top-inner{width:calc(100% - 28px);padding:13px 0;gap:10px}
-  .top nav{gap:8px 12px;font-size:.9rem;line-height:1.4}
+  body{font-size:16px;line-height:1.52}
+  .top-inner{width:calc(100% - 28px);padding:12px 0;gap:9px}
+  .top nav{width:100%;display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;gap:8px 15px;padding:3px 0 7px;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .top nav a{flex:0 0 auto;font-size:.84rem}
   .header-actions{align-self:flex-end}
-  .hero{padding:27px 0 22px}
+  .hero{padding:23px 0 19px}
   .hero-inner,.wrap{width:calc(100% - 28px)}
-  .hero h1{font-size:clamp(2.05rem,9.5vw,2.6rem);line-height:1.1;letter-spacing:-.04em}
-  .hero p{font-size:1.08rem;line-height:1.5}
-  .hero .eyebrow{font-size:.68rem;margin-bottom:10px}
-  .wrap{padding:4px 0 32px}
-  section{margin:25px 0}
-  h2{font-size:1.4rem;line-height:1.24;margin-bottom:11px}
-  h3{font-size:1.08rem}
-  .grid{grid-template-columns:minmax(0,1fr);gap:12px}
-  .card{padding:16px 15px}
-  .card p{line-height:1.52}
-  .small{font-size:.9rem}
-  label{font-size:.94rem}
-  input,select{font-size:16px;padding:11px}
-  button.action{padding:10px 14px}
-  .result{padding:12px}
-  .disclaimer{padding:13px 14px;line-height:1.5}
-  .links{gap:9px 14px}
-  .footer{font-size:.68rem;line-height:1.5;padding:13px 14px 18px}
+  .hero h1{font-size:clamp(1.95rem,8.5vw,2.45rem);line-height:1.1;letter-spacing:-.04em;margin-bottom:9px}
+  .hero p{font-size:1rem;line-height:1.48}
+  .hero .note{font-size:.82rem;line-height:1.45;margin-top:9px}
+  .hero .eyebrow{font-size:.66rem;margin-bottom:8px}
+  .wrap{padding:2px 0 26px}
+  section{margin:21px 0}
+  section>h2{font-size:1.3rem;line-height:1.2;margin-bottom:9px}
+  h3{font-size:1.02rem;line-height:1.3;margin-bottom:7px}
+  .lead{font-size:.96rem;line-height:1.48}
+  .grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .card{padding:13px 13px}
+  .card p{line-height:1.48;margin:7px 0}
+  .small{font-size:.84rem;line-height:1.45}
+  label{font-size:.88rem;line-height:1.35;margin:10px 0 4px}
+  input,select{font-size:16px;padding:9px 10px}
+  button.action{padding:9px 12px;margin-top:10px}
+  .result{padding:10px 11px;margin-top:10px}
+  .result strong{font-size:1.08rem}
+  .disclaimer{padding:11px 12px;line-height:1.48}
+  .links{gap:7px 12px;margin-top:8px}
+  .links a,.pill{font-size:.82rem}
+  .footer{font-size:.68rem;line-height:1.5;padding:12px 14px 17px}
 }
 @media(max-width:680px){body{font-size:16px}}
 @media(max-width:420px){.top-inner{padding:13px 0}.top nav{font-size:.92rem}.hero{padding:27px 0 22px}.hero h1{font-size:2rem}.card{padding:15px}}
@@ -88,7 +93,7 @@ button.action{margin-top:13px;border:1px solid var(--ink);border-radius:0;backgr
 </style>
 </head>
 <body>
-<header class="top"><div class="top-inner"><a href="index.html">← <span data-es="Volver al perfil profesional" data-en="Back to professional profile">Volver al perfil profesional</span></a><nav aria-label="Page navigation"><a href="#herramientas" data-es="Herramientas" data-en="Tools">Herramientas</a><a href="#normativa" data-es="Normativa" data-en="Regulations">Normativa</a><a href="#consultas" data-es="Consultas" data-en="Topics">Consultas</a></nav><div class="header-actions"><div class="language-switch"><button type="button" data-language="es" aria-pressed="true">ES</button><button type="button" data-language="en" aria-pressed="false">EN</button></div><div class="share-menu"><button type="button" class="share-trigger" id="shareToggle" aria-label="Compartir este módulo" aria-expanded="false" aria-controls="shareDropdown" title="Compartir"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg></button><div class="share-dropdown" id="shareDropdown" hidden><p data-es="Compartir este módulo" data-en="Share this module">Compartir este módulo</p><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html&text=Centro%20de%20Consulta%20Contable" target="_blank" rel="noopener noreferrer">X</a><a href="https://wa.me/?text=Centro%20de%20Consulta%20Contable%20https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" id="copyModuleLink" data-es="Copiar enlace" data-en="Copy link">Copiar enlace</button><button type="button" id="nativeShare" data-es="Más opciones…" data-en="More options…">Más opciones…</button></div></div></div></div></header>
+<header class="top"><div class="top-inner"><a href="index.html">← <span data-es="Volver al perfil profesional" data-en="Back to professional profile">Volver al perfil profesional</span></a><nav aria-label="Page navigation"><a href="#herramientas" data-es="Herramientas" data-en="Tools">Herramientas</a><a href="#normativa" data-es="Normativa" data-en="Regulations">Normativa</a><a href="#consultas" data-es="Consultas" data-en="Topics">Consultas</a><a href="#practica-uruguay" data-es="Práctica en Uruguay" data-en="Uruguay practice">Práctica en Uruguay</a><a href="#cfe-guide" data-es="Facturación" data-en="E-invoicing">Facturación</a></nav><div class="header-actions"><div class="language-switch"><button type="button" data-language="es" aria-pressed="true">ES</button><button type="button" data-language="en" aria-pressed="false">EN</button></div><div class="share-menu"><button type="button" class="share-trigger" id="shareToggle" aria-label="Compartir este módulo" aria-expanded="false" aria-controls="shareDropdown" title="Compartir"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg></button><div class="share-dropdown" id="shareDropdown" hidden><p data-es="Compartir este módulo" data-en="Share this module">Compartir este módulo</p><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html&text=Centro%20de%20Consulta%20Contable" target="_blank" rel="noopener noreferrer">X</a><a href="https://wa.me/?text=Centro%20de%20Consulta%20Contable%20https%3A%2F%2Fdannie-almarales.github.io%2Fconsultas-contables.html" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" id="copyModuleLink" data-es="Copiar enlace" data-en="Copy link">Copiar enlace</button><button type="button" id="nativeShare" data-es="Más opciones…" data-en="More options…">Más opciones…</button></div></div></div></div></header>
 <div class="hero"><div class="hero-inner"><p class="eyebrow" data-es="CONTABILIDAD · FINANZAS · NORMATIVA" data-en="ACCOUNTING · FINANCE · REGULATION">CONTABILIDAD · FINANZAS · NORMATIVA</p><h1 data-es="Centro de Consulta Contable" data-en="Accounting Reference Centre">Centro de Consulta Contable</h1><p data-es="Herramientas demostrativas y rutas de consulta para abordar situaciones concretas de la práctica contable y financiera. Cada orientación identifica sus supuestos y remite a fuentes oficiales." data-en="Demonstration tools and reference paths for practical accounting and financial questions. Each guide states its assumptions and links to official sources.">Herramientas demostrativas y rutas de consulta para abordar situaciones concretas de la práctica contable y financiera. Cada orientación identifica sus supuestos y remite a fuentes oficiales.</p><p class="note" data-es="Proyecto de consulta técnica independiente. No sustituye la lectura de la normativa ni el análisis profesional de cada caso." data-en="Independent technical reference project. It does not replace reading the regulations or professional analysis of each case.">Proyecto de consulta técnica independiente. No sustituye la lectura de la normativa ni el análisis profesional de cada caso.</p></div></div>
 <main class="wrap">
 <section><h2 data-es="Consulta por necesidad" data-en="Find by practical need">Consulta por necesidad</h2><p class="lead" data-es="Selecciona una situación para localizar la materia, el criterio que debe analizarse y la referencia normativa pertinente. Las referencias internacionales no implican por sí mismas obligatoriedad en Uruguay." data-en="Select a situation to identify the subject, the criteria to examine and the relevant regulatory reference. International standards are not automatically mandatory in Uruguay.">Selecciona una situación para localizar la materia, el criterio que debe analizarse y la referencia normativa pertinente. Las referencias internacionales no implican por sí mismas obligatoriedad en Uruguay.</p><input class="searchbar" id="topicSearch" type="search" placeholder="Buscar: moneda extranjera, inventarios, activos fijos..." aria-label="Buscar consultas"><div class="grid" id="topicGrid">
