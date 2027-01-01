@@ -60,7 +60,7 @@ section{min-width:0;margin:0}.profile{grid-area:profile}[aria-labelledby=publica
 .publication-list:focus-visible{outline:2px solid #555b55;outline-offset:4px}
 .publication-list .journal-heading{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--rule);font:500 .72rem/1.55 Arial,Helvetica,sans-serif;letter-spacing:.075em;text-transform:uppercase;color:var(--muted)}
 .publication-list .empty-state{margin:12px 0 18px;color:var(--muted);font-size:.94rem;font-style:italic}
-.publication-list .journal-entry{padding:16px 0 18px;border-top:1px solid var(--rule)}
+.publication-list .journal-entry{padding:16px 0 18px;border-top:1px solid var(--rule)}\n.publication-list .journal-note{margin-top:22px;padding:16px 0 4px;border-top:1px solid var(--rule)}\n.publication-list .journal-note .journal-heading{margin:0;padding:0;border:0}\n.publication-list .journal-note .empty-state{max-width:760px;margin:9px 0 12px;font-size:.92rem;font-style:normal}
 .meta{margin:0 0 8px;color:var(--muted);letter-spacing:.045em}
 h2{margin:0 0 10px;font-size:clamp(1.3rem,2.2vw,1.65rem);line-height:1.3;font-weight:400;letter-spacing:-.012em}h2 a{color:var(--ink);text-decoration:none}h2 a:hover{text-decoration:underline}
 .publication p{margin:7px 0}.description{max-width:700px;color:#55534d}.record{display:inline-block;margin-top:5px;font-family:Arial,Helvetica,sans-serif;font-size:.82rem}
@@ -113,8 +113,10 @@ footer{padding:15px 0 22px;border-top:1px solid var(--rule);color:var(--muted);l
         <p class="description" data-i18n="paper2Description">El artículo reflexiona sobre el papel de la información contable y financiera en la gestión empresarial. Examina la clasificación de costos y gastos, las estructuras de costos, la rentabilidad y el análisis mediante razones financieras, destacando la necesidad de transformar los registros contables en información útil para comprender los resultados y fundamentar decisiones empresariales.</p>
         <a class="record" href="https://doi.org/10.5281/zenodo.25459342" target="_blank" rel="noopener noreferrer" data-i18n="viewRecord">Consultar registro en Zenodo →</a>
       </article>
-        <h3 class="journal-heading" data-i18n="journalHeading">Publicaciones en revistas</h3>
-        <p class="empty-state" data-i18n="journalEmpty">Próximamente: artículos publicados en revistas académicas. Esta sección se actualizará a medida que se publiquen nuevos trabajos.</p>
+        <div class="journal-note" aria-labelledby="journal-heading">
+          <h3 class="journal-heading" id="journal-heading" data-i18n="journalHeading">Publicaciones en revistas académicas</h3>
+          <p class="empty-state" data-i18n="journalEmpty">Los artículos publicados en revistas se incorporarán en la ficha de cada trabajo ya presentado aquí, con el nombre de la revista, el enlace al artículo y un breve comentario editorial. El registro de Zenodo se conservará como enlace complementario; cada artículo aparecerá una sola vez.</p>
+        </div>
       </div>
     </section>
 
@@ -161,8 +163,8 @@ footer{padding:15px 0 22px;border-top:1px solid var(--rule);color:var(--muted);l
         profile1: "Dannie Almarales Saborit es Licenciado en Contabilidad y Finanzas, formado en la Facultad de Ciencias Económicas de la Universidad de Holguín. Desarrolla su trayectoria profesional en los ámbitos contable y financiero y reside en Montevideo, Uruguay.",
         profile2: "Su experiencia comprende gestión contable, planificación y control presupuestario, análisis de costos e información financiera. Sus intereses de investigación incluyen la regulación contable, la armonización de los sistemas contables y la gestión empresarial.",
         publicationsLabel: "Publicaciones",
-        journalHeading: "Publicaciones en revistas",
-        journalEmpty: "Próximamente: artículos publicados en revistas académicas. Esta sección se actualizará a medida que se publiquen nuevos trabajos.",
+        journalHeading: "Publicaciones en revistas académicas",
+        journalEmpty: "Los artículos publicados en revistas se incorporarán en la ficha de cada trabajo ya presentado aquí, con el nombre de la revista, el enlace al artículo y un breve comentario editorial. El registro de Zenodo se conservará como enlace complementario; cada artículo aparecerá una sola vez.",
         paperType: "Documento de trabajo · 7 de junio de 2026",
         paper1Title: "La armonización registral contable en Uruguay: reflexiones sobre la conveniencia de un nomenclador nacional de cuentas a la luz de experiencias comparadas",
         paper1Description: "El trabajo examina la armonización registral contable como dimensión de la regulación contable y compara experiencias de Uruguay, España, Portugal, Francia y Cuba. Plantea la necesidad de profundizar la investigación empírica sobre la conveniencia de un nomenclador nacional de cuentas en Uruguay, sin defender de antemano un modelo único.",
@@ -192,8 +194,8 @@ footer{padding:15px 0 22px;border-top:1px solid var(--rule);color:var(--muted);l
         profile1: "Dannie Almarales Saborit holds a degree in Accounting and Finance from the Faculty of Economic Sciences at the University of Holguín. His professional career is in accounting and finance, and he is based in Montevideo, Uruguay.",
         profile2: "His experience includes accounting management, budget planning and control, cost analysis, and financial information. His research interests include accounting regulation, the harmonization of accounting systems, and business management.",
         publicationsLabel: "Publications",
-        journalHeading: "Journal publications",
-        journalEmpty: "Coming soon: articles published in academic journals. This section will be updated as new work is published.",
+        journalHeading: "Academic journal publications",
+        journalEmpty: "Journal articles will be added to the existing record for each work shown here, with the journal name, a link to the published article and a brief editorial note. The Zenodo record will remain as a complementary link; each article will appear only once.",
         paperType: "Working paper · June 7, 2026",
         paper1Title: "Accounting record harmonization in Uruguay: reflections on the case for a national chart of accounts in light of comparative experiences",
         paper1Description: "This paper examines accounting record harmonization as a dimension of accounting regulation and compares experiences from Uruguay, Spain, Portugal, France, and Cuba. It calls for further empirical research into the case for a national chart of accounts in Uruguay, without presupposing a single model.",
